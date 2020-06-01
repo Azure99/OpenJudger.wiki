@@ -2,6 +2,8 @@
 
 本文将详细为您介绍OpenJudger的配置文件，配置文件为程序根目录下Config.json文件
 
+您可以查看[配置模板](https://github.com/Azure99/OpenJudger/wiki/config_template)
+
 如果不存在配置文件，在运行OpenJudger时程序会自动生成一个配置文件模板
 
 修改配置文件后，您需要重新启动OpenJudger以使配置生效
