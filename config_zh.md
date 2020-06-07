@@ -66,7 +66,7 @@
 
 - **Name**: 数据库管理系统(DBMS)名称, 如MySQL数据库
 - **CaseSensitive**: 是否大小写敏感, 推荐false
-- **DriverPath**: 数据库驱动路径, 对于MySQL, 推荐使用
+- **DriverPath**: 数据库驱动路径, 对于MySQL, 推荐使用Pomelo.Data.MySql
 - **Server**: 数据库服务器地址
 - **Database**: 数据库名称
 - **User**: 特权用户名(root)
