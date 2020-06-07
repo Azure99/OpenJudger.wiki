@@ -11,7 +11,7 @@
 
 - **系统**: Ubuntu 18.04.4 LTS
 - **编译器**: GCC 7.5.0
-- **CPU/RAM**: i7-7700HQ 16G
+- **CPU/RAM**: i7-7700HQ / 16G 2400MHz
 - **编译参数**: -fno-asm -fmax-errors=10 -Wall -lm --static -std=c++11
 - **并行任务数**: 4个
 - **HUSTOJ**: 轮询周期1s, 开启UDP任务通知
