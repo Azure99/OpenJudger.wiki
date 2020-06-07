@@ -38,7 +38,7 @@
 
 此部分是OpenJudger的编程语言配置, 描述常规编程题目可以使用的编程语言, 以及如何调用它们的编译器、执行程序
 
-**动态字段**: 您可以在**Path, WorkDirectory, Args**字段中使用<tempdir>和<appdir>, 它们分别代表当前任务的评测目录和OpenJuger所在的根目录
+**动态字段**: 您可以在**Path, WorkDirectory, Args**字段中使用\<tempdir\>和\<appdir\>, 它们分别代表当前任务的评测目录和OpenJuger所在的根目录
 
 - **Name**: 语言名称
 - **JudgeDirectory**: 语言的评测目录, 此语言的所有评测任务都将在此目录下分配临时目录
@@ -62,7 +62,7 @@
 
 此部分是OpenJudger的SQL评测配置, 目前支持MySQL/MariaDB
 
-**动态字段:** 您可以在**ConnStringTemplate**字段中使用<Server> <Database> <User> <Password>来动态生成连接字符串
+**动态字段:** 您可以在**ConnStringTemplate**字段中使用\<Server\> \<Database\> \<User\> \<Password\>来动态生成连接字符串
 
 - **Name**: 数据库管理系统(DBMS)名称, 如MySQL数据库
 - **CaseSensitive**: 是否大小写敏感, 推荐false
