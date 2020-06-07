@@ -64,7 +64,7 @@
 
 **动态字段:** 您可以在**ConnStringTemplate**字段中使用<Server> <Database> <User> <Password>来动态生成连接字符串
 
-- **Name**: 数据库管理系统(DBMS)名称, 如数据库
+- **Name**: 数据库管理系统(DBMS)名称, 如MySQL数据库
 - **CaseSensitive**: 是否大小写敏感, 推荐false
 - **DriverPath**: 数据库驱动路径, 对于MySQL, 推荐使用
 - **Server**: 数据库服务器地址
